@@ -1,0 +1,27 @@
+{
+  "name": "file-organizer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CLI tool to scan, find duplicates, organize and cleanup files",
+  "main": "file-organizer.js",
+  "scripts": {
+    "scan": "node file-organizer.js scan",
+    "duplicates": "node file-organizer.js duplicates",
+    "organize": "node file-organizer.js organize",
+    "cleanup": "node file-organizer.js cleanup"
+  },
+  "keywords": [
+    "cli",
+    "nodejs",
+    "files",
+    "organizer"
+  ],
+  "author": "Andrii Saltykov",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.3"
+  },
+  "directories": {
+    "lib": "lib"
+  }
+}
